@@ -134,6 +134,17 @@ I'm a final-year B.Tech Information Technology student at IIIT Gwalior, passiona
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nishantxoxo&show_icons=true&locale=en&layout=compact&theme=dark" width="35%" />
 </p>
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/nishantxoxo/nishantxoxo/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://raw.githubusercontent.com/nishantxoxo/nishantxoxo/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake"
+         src="https://raw.githubusercontent.com/nishantxoxo/nishantxoxo/output/github-snake.svg">
+  </picture>
+</p>
 <!-- <p align="center">
 </p> -->
 
