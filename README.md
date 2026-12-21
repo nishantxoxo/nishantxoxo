@@ -14,7 +14,7 @@ I'm a final-year B.Tech Information Technology student at IIIT Gwalior, passiona
 
 - 🏆 LeetCode Knight | Codeforces Specialist | CodeChef 3⭐
 
-
+- 🌱 Currently exploring Agentic and Multimodal AI.
 
 - 📫 How to reach me **nishantpriya19@gmail.com**
 
